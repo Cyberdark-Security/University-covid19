@@ -1,83 +1,70 @@
 # 🦠 Predicción de COVID-19 mediante Árboles de Decisión
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python" alt="Python Version">
-  <img src="https://img.shields.io/badge/Scikit--Learn-Latest-orange?style=for-the-badge&logo=scikit-learn" alt="Scikit-Learn">
-  <img src="https://img.shields.io/badge/Status-Finalizado-green?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn">
+  <img src="https://img.shields.io/badge/Data%20Science-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
 </p>
 
 ---
 
-## 📝 Descripción del Proyecto
+## 🎯 Propósito del Proyecto
 
-Este repositorio contiene un análisis exhaustivo y la implementación de un **Modelo de Árbol de Decisión** para clasificar la severidad de los síntomas del COVID-19. A través del uso de herramientas de Machine Learning, exploramos cómo diferentes síntomas y factores demográficos influyen en la detección y clasificación del virus.
+Este repositorio ha sido diseñado con el objetivo de proporcionar una herramienta analítica capaz de clasificar la **gravedad de los síntomas de COVID-19** en pacientes. Utilizando algoritmos de **Machine Learning**, específicamente **Árboles de Decisión**, el proyecto busca identificar patrones críticos en los síntomas que determinan la severidad del caso (Leve, Moderado, Grave).
 
-> **Objetivo:** Entender y visualizar la lógica detrás de la clasificación de pacientes basada en sus síntomas reportados.
+Esta implementación sirve como base para:
+- 🏥 Apoyar el pre-diagnóstico clínico basado en síntomas reportados.
+- 📉 Analizar la correlación entre variables demográficas y la evolución de la enfermedad.
+- 🌳 Visualizar de forma clara las reglas lógicas que el modelo sigue para tomar decisiones.
 
 ---
 
 ## ✨ Características Principales
 
-- 🔍 **Análisis de Datos:** Preprocesamiento y limpieza de datos categóricos.
-- 🌳 **Modelado:** Implementación de árboles de decisión utilizando `DecisionTreeClassifier`.
-- 📊 **Visualización:** Generación de gráficos detallados del árbol para interpretar las reglas de decisión.
-- 📈 **Métricas:** Evaluación del desempeño mediante precisión, recall y matrices de confusión.
+- 🔍 **Detección Automática:** Clasificación precisa basada en síntomas como fiebre, tos seca y dificultad respiratoria.
+- 📊 **Visualización de Decisiones:** Gráficos intuitivos que muestran el recorrido lógico del árbol de decisión.
+- 🧪 **Análisis de Datos:** Procesamiento robusto de datasets provenientes de fuentes globales.
+- ⚡ **Eficiencia:** Implementación optimizada para un entrenamiento rápido y predicciones en tiempo real.
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## 🛠️ Stack Tecnológico
 
-| Herramienta | Uso |
+| Componente | Descripción |
 | :--- | :--- |
-| **Python** 🐍 | Lenguaje principal de desarrollo. |
-| **Pandas** 🐼 | Manipulación y análisis de datos. |
-| **Scikit-Learn** ⚙️ | Creación y entrenamiento del modelo de ML. |
-| **Matplotlib/Seaborn** 🎨 | Visualización de datos y gráficos del modelo. |
-| **Jupyter Notebook** 📓 | Entorno de desarrollo interactivo. |
+| **Lenguaje** | Python 3.x |
+| **Análisis de Datos** | Pandas & NumPy |
+| **Modelado ML** | Scikit-Learn (Decision Trees) |
+| **Visualización** | Matplotlib & Seaborn |
+| **Entorno** | Jupyter Notebooks |
 
 ---
 
-## 🚀 Instalación y Uso
+## 📂 Contenido del Repositorio
 
-### 1. Clonar el repositorio
-```bash
-git clone https://github.com/tu-usuario/covid19-arbol-decision.git
-cd covid19-arbol-decision
-```
+El proyecto se divide en módulos experimentales enfocados en la precisión del modelo:
 
-### 2. Preparar el entorno
-Se recomienda crear un entorno virtual:
+- 📓 `ARbol de decision.ipynb`: Flujo completo de carga, limpieza, entrenamiento y evaluación.
+- 📓 `Covid_arbol.ipynb`: Análisis complementario y visualizaciones avanzadas de la estructura del árbol.
+
+---
+
+## 🚀 Guía de Inicio Rápido
+
+### Requisitos Previos
+Es necesario contar con el dataset `Cleaned-Data.csv` que puede ser obtenido en Kaggle.
+
+### Instalación
 ```bash
-python -m venv venv
-source venv/bin/activate  # En Windows: venv\Scripts\activate
+# Instalar dependencias necesarias
 pip install pandas scikit-learn matplotlib seaborn
 ```
 
-### 3. Dataset
-El modelo requiere el archivo `Cleaned-Data.csv`. Puedes descargarlo desde Kaggle:
-🔗 [COVID-19 Symptoms Checker Dataset](https://www.kaggle.com/datasets/iamhungundji/covid19-symptoms-checker)
-
-### 4. Ejecución
-Abre los notebooks en tu entorno favorito (Jupyter Lab o VS Code):
-- `ARbol de decision.ipynb`
-- `Covid_arbol.ipynb`
-
----
-
-## 📂 Estructura del Repositorio
-
-- 📓 `ARbol de decision.ipynb`: Notebook principal con el flujo completo de ML.
-- 📓 `Covid_arbol.ipynb`: Notebook secundario con enfoques adicionales de visualización.
-- 📄 `REPORTE_MEJORAS.md`: Informe detallado sobre mejoras de seguridad y desarrollo.
-- 📄 `README.md`: Este archivo informativo.
-
----
-
-## 💡 Mejoras Sugeridas
-Para un análisis más profundo de cómo mejorar este proyecto en términos de **Seguridad** y **Arquitectura**, consulta el archivo [REPORTE_MEJORAS.md](./REPORTE_MEJORAS.md).
+### Ejecución
+Simplemente ejecuta los archivos `.ipynb` en tu entorno de Jupyter favorito para replicar los resultados y visualizar el árbol generado.
 
 ---
 
 <p align="center">
-  Hecho con ❤️ para la comunidad científica y tecnológica.
+  <b>Hecho por Cyberdark by Whoami-labs.com</b>
 </p>
